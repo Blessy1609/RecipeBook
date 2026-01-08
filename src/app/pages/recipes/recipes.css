@@ -1,0 +1,17 @@
+
+h1 {
+  font-family: 'Poppins', sans-serif;
+  color: #ff6b6b; 
+  text-align: center;
+  font-weight: 700;
+  padding: 20px 0;
+  margin-bottom: 1rem;
+}
+
+
+app-card {
+  display: block;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}

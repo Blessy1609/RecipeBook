@@ -1,0 +1,46 @@
+
+.aboutt {
+  font-family: 'Poppins', sans-serif;
+  color: #2f2f2f;
+  background-color: #fff8f0;
+  padding-bottom: 50px;
+}
+
+
+.aboutt h1.fw-bold,
+.aboutt h3.fw-bold {
+  color: #ff6b6b; 
+}
+
+
+.aboutt p.text-muted {
+  color: #555;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+
+.aboutt .container.py-5 {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+.aboutt img {
+  display: block;
+  margin: 30px auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 700px;
+
+}
+
+
+.aboutt .text-center p.fs-6 {
+  color: #777;
+  font-size: 0.95rem;
+  margin-top: 30px;
+}
+
+

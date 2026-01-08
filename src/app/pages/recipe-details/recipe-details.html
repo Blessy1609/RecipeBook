@@ -1,0 +1,70 @@
+<div class="container py-5">
+  @if (recipe) {
+    <div class="row">
+      <div class="col-lg-6">
+        <img
+          [src]="recipe.image"
+          [alt]="recipe.name"
+          class="img-fluid rounded"
+        />
+      </div>
+
+      <div class="col-lg-6">
+        <h1 class="fw-bold mb-3">{{ recipe.name }}</h1>
+
+        <p class="text-muted fs-5 mb-2">
+          Cuisine: {{ recipe.cuisine }}
+        </p>
+
+        <p class="text-muted mb-3">
+          Difficulty: {{ recipe.difficulty }}
+        </p>
+
+        <div class="mb-3">
+          <span class="badge bg-success fs-6">
+            ⭐ {{ recipe.rating }} / 5
+          </span>
+          <span class="text-muted ms-2">
+            ({{ recipe.reviewCount }} reviews)
+          </span>
+        </div>
+
+        <p class="mb-2">
+          ⏱ Prep: {{ recipe.prepTimeMinutes }} mins |
+          Cook: {{ recipe.cookTimeMinutes }} mins
+        </p>
+
+        <p class="mb-4">
+          🔥 Calories: {{ recipe.caloriesPerServing }}
+        </p>
+
+        <h5>Ingredients</h5>
+        <ul>
+          @for (item of recipe.ingredients; track item) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+
+        <h5>Instructions</h5>
+        <ol>
+          @for (step of recipe.instructions; track step) {
+            <li>{{ step }}</li>
+          }
+        </ol>
+
+        <div class="d-flex gap-3 mt-4">
+          <button class="btn btn-primary btn-lg flex-grow-1">
+            Save Recipe
+          </button>
+          <button class="btn btn-outline-secondary btn-lg flex-grow-1">
+            Add to Wishlist
+          </button>
+        </div>
+      </div>
+    </div>
+  } @else {
+    <div class="text-center py-5">
+      <p class="text-muted fs-5">Loading recipe details...</p>
+    </div>
+  }
+</div>

@@ -1,0 +1,15 @@
+<div class="row" style="justify-content: space-around;">
+@for (i of cards; track $index){
+  <div class="card" style="width: 18rem;" >
+    <h6>{{i.id}}</h6>
+    <h5 class="card-title">{{i.name}}</h5>
+  <img src="{{i.image}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">{{i.description}}</p>
+    <h6>Cuisine: {{i.cuisine}}</h6>
+    <h6>Difficulty: {{i.difficulty}}</h6>
+    <button class="btn btn-primary btn-sm" (click)="viewRecipeDetail(i)">See More</button>
+
+  </div>
+</div>
+}
